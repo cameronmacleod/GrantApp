@@ -1,0 +1,105 @@
+# Report Creator - Financial Analysis System for Aldea
+
+## Purpose
+
+This system is designed to create detailed financial reports by processing data from Tripletex (an accounting/ERP system) for [Aldea](http://aldea.art/). It transforms raw accounting data into structured, hierarchical reports that analyze various aspects of the organization's finances.
+## Core Functionality
+
+### 1. Data Collection
+
+Fetches financial data from Tripletex API for multiple years (2021-2024)
+
+Collects two main types of data:
+- Ledger Postings (accounting entries)
+- Time Reports (employee work hours)
+### 2. Report Types
+
+The system generates three distinct reports:
+
+#### a. Main Report (Report 1)
+Focuses on basic financial structure
+
+**Categories:**
+- Expenses (accounts 4000-7999)
+- Revenue (accounts 3000-3990)
+- Employee costs and categorization
+- Department-wise breakdown
+
+#### b. Project Funding Report (Report 2)
+Complex analysis including:
+- Department performance
+- Workshop analysis
+- Employee labor distribution
+- Sales percentage calculations
+- General house costs
+- Administrative cost allocation
+- Project-specific funding
+
+#### c. Outside of Final Balance Report (Report 3)
+Handles special categories:
+- Equipment purchases
+- Financial income/expenses
+- Tax-related items
+- Items outside normal operations
+### 3. Key Calculations
+
+#### Labor Cost Distribution
+- Calculates employee labor costs per department
+- Distributes administrative work across departments
+- Handles special cases (e.g., Magnhild admin work)
+- Uses time reporting data to calculate percentages
+
+#### Sales Analysis
+- Calculates sales percentages by department
+- Analyzes workshop performance
+- Tracks project-specific revenue
+
+#### Cost Allocation
+- Distributes general house costs
+- Allocates administrative expenses
+- Handles depreciation
+- Manages infrastructure costs
+### 4. Data Visualization
+
+- Presents data in a hierarchical tree structure
+- Allows expanding/collapsing of categories
+- Shows year-by-year comparisons (2021-2024)
+- Provides detailed breakdowns at multiple levels
+
+### 5. Export Capabilities
+
+- Allows downloading of reports in CSV format
+- Maintains formatting and hierarchy in exports
+- Includes all financial periods in exports
+## Technical Implementation
+
+### Data Processing Pipeline:
+1. API data fetching
+2. Data normalization and merging
+3. Category-based filtering
+4. Hierarchical structure creation
+5. Calculations and allocations
+6. Report generation
+7. Visual presentation
+
+### Key Features
+- Real-time data processing
+- Memory usage monitoring
+- Caching capabilities
+- Error handling
+- Data validation
+- Flexible report structure
+## Business Value
+
+- Provides clear financial overview
+- Enables department performance analysis
+- Tracks project profitability
+- Manages resource allocation
+- Supports decision-making with detailed financial data
+- Ensures transparent cost distribution
+- Facilitates year-over-year comparison
+
+---
+
+This system serves as a crucial tool for Aldea's financial management, providing detailed insights into their operations while handling complex cost allocations and departmental analyses.
+
